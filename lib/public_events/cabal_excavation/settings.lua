@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "c" is the event prefix.
 c.KEY = "c"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/cabal_excavation"
 c.LANDER_KEY, c.SHIP_KEY = "c.lp", "c.sp"
 c.LANDER_REQUEST_KEY, c.ZONE_REQUEST_KEY, c.WAVE_REQUEST_KEY = "c.ql", "c.qz", "c.qw"
 -- Wave keys: sent drop count, one live flag per wave index, deaths, and one standing flag per

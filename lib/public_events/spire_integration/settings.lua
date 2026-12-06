@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "e" is the event prefix.
 c.KEY = "e"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/spire_integration"
 c.WAVE_KEY = "e.w"
 c.REQUEST_KEY = "e.q"
 c.DEAD_KEY = "e.d"

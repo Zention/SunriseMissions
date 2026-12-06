@@ -375,6 +375,8 @@ local function clear_sector(context, scope, sector)
     scope:set_variable(SECTOR_KEY, SECTOR_CLEARED)
     -- The chest opens and grants nothing: no script call reaches an account.
     set_objects(context, sector.chest, true)
+    -- Archipelago names a Lost Sector by its region, the key of its entry in sectors.lua.
+    context:report_milestone("lost_sector/" .. sector.region)
 end
 
 -- Retail unlocks the chest on the boss. Without an authored boss name, a full clear stands in.
@@ -507,6 +509,9 @@ function freeroam.new(definition)
             zone.sector.squads = encounter.squads
             zone.sector.boss = encounter.boss
             zone.sector.chest = encounter.chest
+        end
+        if zone.sector ~= nil then
+            zone.sector.region = zone.region
         end
         zone.patrol = zone.patrol or {}
         zone.ambient = zone.ambient or {}

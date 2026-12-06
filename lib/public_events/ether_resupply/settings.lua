@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "er" is the event prefix.
 c.KEY = "er"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/ether_resupply"
 c.PRIME_KEY = "er.pr"
 -- The skeleton-crew Skiff and its three Vandals; the crew key takes the Vandal's index.
 c.SKIFF_KEY, c.CREW_KEY = "er.sk", "er.cr"

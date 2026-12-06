@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "g" is the event prefix.
 c.KEY = "g"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/glimmer_extraction"
 -- Attempt progress: site index, its stage and the extractor counter.
 c.SITE_KEY, c.STAGE_KEY, c.DEFEATED_KEY = "g.si", "g.sg", "g.df"
 -- Squad request keys carry the site index; a held key means the squad is live.

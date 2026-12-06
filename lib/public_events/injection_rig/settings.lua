@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "r" is the event prefix.
 c.KEY = "r"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/injection_rig"
 c.SHIP_KEY, c.SPIRE_KEY, c.PYLON_KEY = "r.sd", "r.sp", "r.py"
 c.SHIELD_KEY, c.SHIELD_LARGE_KEY = "r.sh", "r.sl"
 c.RIG_REQUEST_KEY = "r.qr"

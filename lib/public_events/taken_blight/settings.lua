@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "tb" is the event prefix.
 c.KEY = "tb"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/taken_blight"
 -- Location index, the move in progress, Blight Integrity and the final-location window.
 c.LOCATION_KEY, c.PURSUING_KEY, c.INTEGRITY_KEY, c.FINAL_KEY = "tb.l", "tb.mv", "tb.i", "tb.f"
 -- One live flag and one placement request per squad index of the current location.

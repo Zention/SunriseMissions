@@ -313,6 +313,8 @@ function Event:finish(context, scope, succeeded)
     self:stop(context, scope, true)
     self.hooks.on_finish(context, scope, succeeded)
     if succeeded then
+        -- Archipelago counts each event family once per destination; repeats are ignored.
+        if settings.MILESTONE ~= nil then context:report_milestone(settings.MILESTONE) end
         self:say(context, heroic and settings.CUE_HEROIC_SUCCESS or settings.CUE_SUCCESS)
         local prelude = self.hooks.prelude
         if prelude ~= nil then

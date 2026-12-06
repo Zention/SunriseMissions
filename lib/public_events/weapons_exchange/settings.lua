@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "w" is the event prefix.
 c.KEY = "w"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/weapons_exchange"
 -- Per-squad keys: a live flag and the placement request; the unit's id completes the key.
 c.LIVE_KEY, c.REQUEST_KEY = "w.l", "w.q"
 -- Wave flags: the Walker has been called, and the Walker deaths that count toward success.

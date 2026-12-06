@@ -3,6 +3,8 @@ local c = {}
 
 -- Retained keys preserve a running attempt across script reloads; "w" is the event prefix.
 c.KEY = "w"
+-- The name Archipelago counts a success of this family under.
+c.MILESTONE = "public_event/witches_ritual"
 -- Row stage (1 wizards, 2 portal open, 3 boss), wizards killed, placement and ended-generation
 -- prefixes, live flag prefix, crystals destroyed, circle state and wave count.
 c.STAGE_KEY, c.KILLED_KEY, c.UNIT_KEY, c.ENDED_KEY = "w.sg", "w.k", "w.u", "w.e"
